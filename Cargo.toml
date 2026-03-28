@@ -28,7 +28,7 @@ repository = "https://github.com/rust-vsock/vsock-rs"
 version = "0.2.150"
 
 [dependencies.nix]
-version = "0.28.0"
+version = "0.31.2"
 features = [
     "ioctl",
     "socket",
